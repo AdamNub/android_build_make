@@ -2541,6 +2541,7 @@ IGNORE_RECOVERY_ROOT_PATHS := $(addprefix --exclude=/root/,$(BOARD_RECOVERY_ROOT
 recovery_kernel := $(INSTALLED_RECOVERY_KERNEL_TARGET)
 recovery_ramdisk := $(PRODUCT_OUT)/ramdisk-recovery.img
 recovery_uncompressed_ramdisk := $(PRODUCT_OUT)/ramdisk-recovery.cpio
+include vendor/twrp/build/tasks/kernel.mk
 recovery_resources_common := bootable/recovery/res
 
 # Set recovery_density to a density bucket based on TARGET_SCREEN_DENSITY, PRODUCT_AAPT_PREF_CONFIG,
